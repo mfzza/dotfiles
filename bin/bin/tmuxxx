@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+tmux attach || tmux new-session -s MAIN
+
+# if [[ -z "$CONTAINER_ID" ]]; then
+#     if [[ -z "$TMUX" ]]; then
+#         tmux attach || tmux new-session -s MAIN
+#     fi
+# elif [[ "$CONTAINER_ID" = "btw" ]]; then
+#     if [[ -z "$TMUX" ]]; then
+#         # tmux -S /var/tmp attach || tmux -S /var/tmp new-session -s MAIN
+#         TMUX_TMPDIR=/var/tmp tmux attach || TMUX_TMPDIR=/var/tmp tmux new-session -s MAIN
+#     fi
+# fi
