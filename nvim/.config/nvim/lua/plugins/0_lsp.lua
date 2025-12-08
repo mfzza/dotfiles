@@ -97,16 +97,22 @@ return {
 
             -- clangd
             vim.lsp.config('clangd', {
+                on_attach = on_attach,
                 capabilities = capabilities,
+                filetypes = { 'c', 'cpp', 'cc', 'cxx' },
                 cmd = {
-                    -- '/usr/bin/clangd',
-                    'clangd',
-                    '--fallback-style=WebKit',
+                    'clangd-19',
                     '--header-insertion=never',
-                    -- '--query-driver=/home/fuzz/Devs/tools/arm-gnu-toolchain/bin/arm-none-eabi-gcc',
+                    '--header-insertion-decorators=false',
+                    '--clang-tidy=true',
+                    '--background-index=true',
+                    '--pch-storage=memory',
+                    '--completion-style=detailed',
+                    '--j=4',
+                    '--fallback-style=WebKit',
                 },
             })
-            --
+            vim.lsp.enable 'clangd'
             -- -- js
             -- require('lspconfig').ts_ls.setup {
             --     capabilities = capabilities,
