@@ -69,7 +69,7 @@ return {
             local capabilities = require('blink.cmp').get_lsp_capabilities()
 
             -- Lua
-            vim.lsp.config('lua_ls',{
+            vim.lsp.config('lua_ls', {
                 capabilities = capabilities,
                 settings = {
                     Lua = {
@@ -83,18 +83,17 @@ return {
             })
 
             -- bashls
-            vim.lsp.config('bashls',{
+            vim.lsp.config('bashls', {
                 capabilities = capabilities,
             })
 
             -- fish
-            vim.lsp.config('fish_lsp',{
+            vim.lsp.config('fish_lsp', {
                 capabilities = capabilities,
             })
 
             -- go
-            -- require('lspconfig').gopls.setup {
-            vim.lsp.config('gopls', { capabilities = capabilities })
+            vim.lsp.enable('gopls', { capabilities = capabilities })
 
             -- clangd
             vim.lsp.config('clangd', {
