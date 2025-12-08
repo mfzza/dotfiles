@@ -134,8 +134,8 @@ return {
             require('mini.diff').setup { -- [[[
                 view = { style = 'sign', signs = { add = '+', change = '~', delete = '-' } },
                 mappings = {
-                    apply = '<leader>gh',
-                    reset = '<leader>gH',
+                    apply = '<leader>ga',
+                    reset = '<leader>gr',
                     textobject = '<leader>gh',
                 },
             } -- ]]]
