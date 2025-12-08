@@ -33,9 +33,9 @@ return {
 
         -- terminal
         { "<c-/>", function() Snacks.terminal() end, desc = "Terminal" },
-        { "<c-;>", function() Snacks.terminal('/usr/bin/fish') end, desc = "Float Terminal" },
         { "<c-/>", '<cmd>close<cr>', mode = "t" },
-        { "<c-;>", '<cmd>close<cr>', mode = "t" },
+        { "<c-\\>", function() Snacks.terminal('/usr/bin/fish') end, desc = "Float Terminal" },
+        { "<c-\\>", '<cmd>close<cr>', mode = "t" },
 
         { "<leader>fR", function() Snacks.rename.rename_file() end, desc = "snacks: [f]ile [R]ename" },
         { "<leader>fe", function () Snacks.explorer() end, desc = "snacks: [f]ile [e]xplorer" },
