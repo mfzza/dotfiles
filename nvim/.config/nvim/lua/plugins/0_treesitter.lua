@@ -34,10 +34,9 @@ return {
         'nvim-treesitter/nvim-treesitter-context',
         -- event = 'VeryLazy',
         Lazy = true,
-        cmd = {"TSContextToggle", "TSContextEnable"},
         opts = {
             enable = false,
-            max_lines = 3,
+            -- max_lines = 3,
         },
     },
 }

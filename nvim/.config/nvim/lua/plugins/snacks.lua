@@ -170,7 +170,7 @@ return {
                 Snacks.toggle.new({
                     name = 'TSContext',
                     get = function() return require('treesitter-context').enabled() end,
-                    set = function() vim.cmd.TSContextToggle() end,
+                    set = function() vim.cmd("TSContext toggle") end,
                 }, {}):map '\\c'
                 Snacks.toggle.new({
                     name = 'autoformat',
