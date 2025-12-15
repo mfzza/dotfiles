@@ -14,6 +14,7 @@ return {
         completion = {
             accept = { auto_brackets = { enabled = false } },
             menu = {
+                border = 'double',
                 draw = {
                     columns = { { 'kind_icon' }, { 'label', 'label_description', gap = 1 }, { 'kind' } },
                     components = {
@@ -31,7 +32,7 @@ return {
                     },
                 },
             },
-            documentation = { auto_show = true, auto_show_delay_ms = 500, window = { border = 'single' } },
+            documentation = { auto_show = true, auto_show_delay_ms = 500, window = { border = 'double' } },
             -- list = { selection = { preselect = true } },
         },
 
@@ -54,6 +55,7 @@ return {
         -- See the fuzzy documentation for more information
         fuzzy = { implementation = 'prefer_rust_with_warning' },
 
+        -- signature = { enabled = true, { window = { border = 'double' } } },
         signature = { enabled = true },
     },
     opts_extend = { 'sources.default' },

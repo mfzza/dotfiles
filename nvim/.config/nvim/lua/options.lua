@@ -49,6 +49,7 @@ vim.opt.shiftwidth = 4
 vim.opt.tabstop = 4
 
 vim.opt.conceallevel = 1
+vim.o.winborder = 'double'
 -- vim.opt.cmdheight = 0
 
 -- vim.opt.statusline = "%f %h%m%r %P %-14.(%l,%c%V%)"
