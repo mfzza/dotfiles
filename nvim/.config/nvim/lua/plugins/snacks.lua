@@ -61,10 +61,10 @@ return {
         { "<leader>/", function() Snacks.picker.grep_buffers() end, desc = "search" },
 
         -- picker find or file [[[
-        { "<leader>fs", function() Snacks.picker.smart() end, desc = "[f]ind file [s]mart" },
+        { "<leader>fS", function() Snacks.picker.smart() end, desc = "[f]ind file [s]mart" },
         { "<leader>f<space>", function() Snacks.picker.buffers() end, desc = "[f]ind [b]uffers" },
         { "<leader>fc", function() Snacks.picker.files({ cwd = vim.fn.stdpath("config") }) end, desc = "[f]ind [c]onfig file" },
-        { "<leader>ff", function() Snacks.picker.files() end, desc = "[f]ind [f]iles" },
+        { "<leader>fs", function() Snacks.picker.files() end, desc = "[f]ind file[s]" },
         { "<leader>fg", function() Snacks.picker.git_files() end, desc = "[f]ind [g]it files" },
         { "<leader>fp", function() Snacks.picker.projects() end, desc = "[f]ind [p]rojects" },
         { "<leader>fr", function() Snacks.picker.recent() end, desc = "[f]ind [r]ecent files" },
