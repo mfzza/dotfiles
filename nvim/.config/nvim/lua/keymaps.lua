@@ -65,6 +65,9 @@ map('x', 'g/', '<esc>/\\%V', { silent = false, desc = 'Search inside visual sele
 map('n', 'yc', 'yygccp', { remap = true })
 map('v', 'yc', 'ygvgc`>p', { remap = true })
 
+map('n', 'yp', 'yyp', { remap = true })
+map('v', 'yp', 'y`>p', { remap = true })
+
 -- quit buffer but this one
 map('n', '<leader>qb', '<cmd>%bd|e#<cr>', { desc = '[q]uit other [b]uffer' })
 
