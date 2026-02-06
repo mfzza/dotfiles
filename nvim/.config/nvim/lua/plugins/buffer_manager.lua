@@ -4,6 +4,8 @@ return {
         dependencies = 'nvim-lua/plenary.nvim',
         lazy = true,
         opts = {
+            width = 0.5,
+            height = 0.5,
             line_keys = '1234567890',
             select_menu_item_commands = {
                 v = { key = '<C-v>', command = 'vsplit' },

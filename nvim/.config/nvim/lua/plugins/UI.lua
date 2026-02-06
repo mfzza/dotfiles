@@ -9,7 +9,6 @@ return {
     { 'nvim-zh/colorful-winsep.nvim', cond = false },
     { 'eandrju/cellular-automaton.nvim', cond = true },
     { 'rachartier/tiny-glimmer.nvim', cond = false },
-    { 'chrisgrieser/nvim-origami', cond = false },
     { 'm4xshen/hardtime.nvim', cond = true },
     { 'jake-stewart/auto-cmdheight.nvim', cond = false },
 
@@ -45,18 +44,6 @@ return {
                 -- your configuration
             },
         },
-    },
-
-    {
-        'chrisgrieser/nvim-origami',
-        event = 'VeryLazy',
-        opts = {},
-
-        -- recommended: disable vim's auto-folding
-        init = function()
-            vim.opt.foldlevel = 99
-            vim.opt.foldlevelstart = 99
-        end,
     },
 
     {

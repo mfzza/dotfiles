@@ -49,7 +49,13 @@ vim.opt.shiftwidth = 4
 vim.opt.tabstop = 4
 
 vim.opt.conceallevel = 1
-vim.o.winborder = 'double'
+-- vim.o.winborder = 'double'
+vim.o.termguicolors = true
+
+-- Treesitter folding
+-- vim.opt.foldmethod = 'expr'
+-- vim.opt.foldexpr = 'nvim_treesitter#foldexpr()'
+-- vim.opt.foldlevelstart = 99
 -- vim.opt.cmdheight = 0
 
 -- vim.opt.statusline = "%f %h%m%r %P %-14.(%l,%c%V%)"

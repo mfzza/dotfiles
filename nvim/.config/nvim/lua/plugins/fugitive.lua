@@ -2,7 +2,7 @@ return {
     {
         -- git plugin
         'tpope/vim-fugitive',
-        lazy = true,
+        -- lazy = true,
         cmd = 'Git',
         keys = {
             { '<leader>gg', '<CMD>Git<CR>', desc = '[g]it [s]tatus' },

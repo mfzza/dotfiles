@@ -131,15 +131,15 @@ return {
                 },
                 window = { delay = 300, config = { width = 'auto', border = 'double' } },
             } -- ]]]
-            require('mini.diff').setup { -- [[[
-                view = { style = 'sign', signs = { add = '+', change = '~', delete = '-' } },
-                mappings = {
-                    apply = '<leader>ga',
-                    reset = '<leader>gr',
-                    textobject = '<leader>gh',
-                },
-            } -- ]]]
-            require('mini.git').setup()
+            -- require('mini.diff').setup { -- [[[
+            --     view = { style = 'sign', signs = { add = '+', change = '~', delete = '-' } },
+            --     mappings = {
+            --         apply = '<leader>ga',
+            --         reset = '<leader>gr',
+            --         textobject = '<leader>gh',
+            --     },
+            -- } -- ]]]
+            -- require('mini.git').setup()
             require('mini.sessions').setup { autoread = true }
             require('mini.cursorword').setup()
             require('mini.icons').setup()
@@ -150,8 +150,8 @@ return {
 
         keys = { -- [[[
             { '<leader>qs', '<cmd>lua MiniSessions.select()<cr>', desc = 'Select Session' },
-            { '\\g', '<cmd>lua MiniDiff.toggle_overlay()<cr>', desc = 'Toggle diff overlay' },
-            { '\\G', '<cmd>lua MiniDiff.toggle()<cr>', desc = 'Toggle diff' },
+            -- { '\\g', '<cmd>lua MiniDiff.toggle_overlay()<cr>', desc = 'Toggle diff overlay' },
+            -- { '\\G', '<cmd>lua MiniDiff.toggle()<cr>', desc = 'Toggle diff' },
             {
                 '<leader>e',
                 function()

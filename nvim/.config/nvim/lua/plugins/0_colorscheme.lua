@@ -26,7 +26,8 @@ local toggleTransparent = function()
 
         -- === EVERFOREST ===
     elseif colorscheme == 'everforest' then
-        require('everforest').setup { transparent_background_level = vim.g.transparent_background and 2 or 0 }
+        -- require('everforest').setup { transparent_background_level = vim.g.transparent_background and 2 or 0 }
+        vim.g.everforest_transparent_background = vim.g.transparent_background and 2 or 0
         vim.cmd.colorscheme(colorscheme)
 
         -- === MODUS ===
@@ -51,18 +52,21 @@ vim.api.nvim_create_user_command('ToggleTransparent', toggleTransparent, { desc 
 
 return {
     -- list of colorscheme
-    { 'slugbyte/lackluster.nvim',     priority = 1000, lazy = true },
-    { 'rose-pine/neovim',             priority = 1000, lazy = false, name = 'rose-pine' },
-    { 'neanias/everforest-nvim',      priority = 1000, lazy = true },
-    { 'p00f/alabaster.nvim',          priority = 1000, lazy = true },
-    { 'navarasu/onedark.nvim',        priority = 1000, lazy = true },
+    { 'slugbyte/lackluster.nvim', priority = 1000, lazy = true },
+    { 'rose-pine/neovim', priority = 1000, lazy = true, name = 'rose-pine' },
+    { 'p00f/alabaster.nvim', priority = 1000, lazy = true },
+    { 'navarasu/onedark.nvim', priority = 1000, lazy = true },
     { 'miikanissi/modus-themes.nvim', priority = 1000, lazy = true },
-    { 'vague2k/vague.nvim',           priority = 1000, lazy = true },
+    { 'vague2k/vague.nvim', priority = 1000, lazy = true },
+    { 'everviolet/nvim', priority = 1000, name = 'evergarden', lazy = true },
+    -- { 'neanias/everforest-nvim', priority = 1000, lazy = false },
+    { 'sainnhe/everforest', priority = 1000, lazy = false },
 
     -- CONFIG
     {
         'p00f/alabaster.nvim',
         config = function()
+            vim.o.termguicolors = true
             vim.g.alabaster_dim_comments = true
             vim.cmd.colorscheme 'alabaster'
         end,
@@ -87,21 +91,23 @@ return {
         end,
     },
 
-    {
-        'neanias/everforest-nvim',
-        config = function()
-            require('everforest').setup {
-                background = 'hard',
-                diagnostic_text_highlight = true,
-                dim_inactive_windows = true,
-                diagnostic_line_highlight = true,
-                on_highlights = function(hl)
-                    -- hl.Visual = {  bg = '#7c7a72' }
-                    hl.Visual = { bg = '#8c4d4f' }
-                end,
-            }
-        end,
-    },
+    -- {
+    --     'neanias/everforest-nvim',
+    --     config = function()
+    --         require('everforest').setup {
+    --             vim.cmd.colorscheme 'everforest',
+    --             background = 'Hard',
+    --             diagnostic_text_highlight = true,
+    --             -- dim_inactive_windows = true,
+    --             dim_inactive_windows = false,
+    --             diagnostic_line_highlight = true,
+    --             -- on_highlights = function(hl)
+    --             --     -- hl.Visual = {  bg = '#7c7a72' }
+    --             --     hl.Visual = { bg = '#8c4d4f' }
+    --             -- end,
+    --         }
+    --     end,
+    -- },
 
     {
         'navarasu/onedark.nvim',
@@ -114,23 +120,63 @@ return {
     },
 
     {
-        "miikanissi/modus-themes.nvim",
+        'miikanissi/modus-themes.nvim',
         config = function()
             require('modus-themes').setup {
                 -- variant = 'tritanopia'
-                variant = 'deuteranopia'
+                variant = 'deuteranopia',
+
                 -- variant = 'tinted'
             }
-            vim.cmd("colorscheme modus")
+            vim.cmd 'colorscheme modus'
         end,
     },
 
     {
-        "vague2k/vague.nvim",
+        'vague2k/vague.nvim',
         config = function()
-            require("vague").setup({
-            })
-            vim.cmd("colorscheme vague")
-        end
+            require('vague').setup {}
+            vim.o.termguicolors = true
+            vim.cmd 'colorscheme vague'
+        end,
+    },
+
+    {
+        'everviolet/nvim',
+        config = function()
+            vim.cmd.colorscheme 'evergarden'
+        end,
+        opts = {
+            theme = {
+                variant = 'fall', -- 'winter'|'fall'|'spring'|'summer'
+                accent = 'green',
+            },
+            editor = {
+                transparent_background = false,
+                sign = { color = 'none' },
+                float = {
+                    color = 'mantle',
+                    solid_border = false,
+                },
+                completion = {
+                    color = 'surface0',
+                },
+            },
+        },
+    },
+
+    {
+    'sainnhe/everforest',
+        config = function()
+            vim.g.everforest_dim_inactive_windows = true
+            -- vim.g.everforest_transparent_background = 2
+            vim.g.everforest_background = 'hard'
+            vim.g.everforest_enable_italic = true
+            -- vim.g.everforest_sign_column_background = 'none'
+            vim.g.everforest_float_style = 'blend'
+            vim.g.everforest_inlay_hints_background = 'dimmed'
+            vim.cmd.colorscheme 'everforest'
+        end,
+
     },
 }

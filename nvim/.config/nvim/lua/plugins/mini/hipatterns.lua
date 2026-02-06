@@ -8,6 +8,7 @@ return {
             hack = { pattern = '%f[%w]()HACK()%f[%W]', group = 'MiniHipatternsHack' },
             todo = { pattern = '%f[%w]()TODO()%f[%W]', group = 'MiniHipatternsTodo' },
             note = { pattern = '%f[%w]()NOTE()%f[%W]', group = 'MiniHipatternsNote' },
+            debug = { pattern = '%f[%w]()DEBUG()%f[%W]', group = 'MiniHipatternsFixme' },
         },
     }, -- ]]]
 }

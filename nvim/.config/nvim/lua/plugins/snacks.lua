@@ -8,7 +8,7 @@ return {
         bigfile = { enabled = true },
         quickfile = { enabled = true },
         indent = { -- [[[
-            enabled = false, -- disable first
+            enabled = true,
             indent = {},
             animate = { enabled = false },
             scope = { char = '▎', underline = true, only_current = true },
@@ -139,7 +139,7 @@ return {
                 Snacks.toggle.line_number():map '\\l'
 
                 Snacks.toggle.treesitter():map '\\T'
-                Snacks.toggle.option('background', { off = 'light', on = 'dark', name = 'Dark Background' }):map '\\b'
+                -- Snacks.toggle.option('background', { off = 'light', on = 'dark', name = 'Dark Background' }):map '\\b'
                 Snacks.toggle.inlay_hints():map '\\h'
 
                 Snacks.toggle.zen():map '\\z'

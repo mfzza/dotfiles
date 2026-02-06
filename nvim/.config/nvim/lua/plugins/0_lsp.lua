@@ -2,7 +2,7 @@ return {
     {
         'folke/lazydev.nvim',
         ft = 'lua',
-        cmd = 'LazyDev',
+        -- cmd = 'LazyDev',
         opts = {
             library = {
                 { path = '${3rd}/luv/library', words = { 'vim%.uv' } },
@@ -109,7 +109,7 @@ return {
                     '--pch-storage=memory',
                     '--completion-style=detailed',
                     '--j=4',
-                    '--fallback-style=WebKit',
+                    '--fallback-style=Google',
                 },
             })
             vim.lsp.enable 'clangd'
