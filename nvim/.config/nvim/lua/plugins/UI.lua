@@ -6,7 +6,6 @@
 return {
     -- LIST PLUGIN
     { 'mvllow/modes.nvim', cond = true },
-    { 'nvim-zh/colorful-winsep.nvim', cond = false },
     { 'eandrju/cellular-automaton.nvim', cond = true },
     { 'rachartier/tiny-glimmer.nvim', cond = false },
     { 'm4xshen/hardtime.nvim', cond = true },
@@ -23,12 +22,6 @@ return {
                 set_cursorline = true,
             }
         end,
-    },
-
-    {
-        'nvim-zh/colorful-winsep.nvim',
-        config = true,
-        event = { 'WinLeave' },
     },
 
     { 'eandrju/cellular-automaton.nvim' },
